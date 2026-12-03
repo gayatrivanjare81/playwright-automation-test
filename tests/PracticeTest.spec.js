@@ -17,5 +17,5 @@ test('Valid Login', async ({ page }) => {
     process.env.SAUCE_PASSWORD
   );
 
-  //await expect(page).toHaveURL(/inventory/);
+  await expect(page).toHaveURL(/inventory/);
 });

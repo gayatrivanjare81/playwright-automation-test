@@ -22,6 +22,6 @@ export class InventoryPage {
     }
 
     async verifyCartBadge(expectedCount) {
-        await expect(this.shoppingCartBadge).toHaveText(expectedCount);
+    await expect(this.shoppingCartBadge).toHaveText(String(expectedCount));
     }
 }
